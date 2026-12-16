@@ -1,6 +1,6 @@
 # DocChat — MERN RAG Application
 
-A full-stack **Retrieval-Augmented Generation (RAG)** application built with the MERN stack. Sign up, upload documents (PDF, TXT, Markdown), then ask questions and get **streaming answers** grounded in your document content.
+A full-stack **Retrieval-Augmented Generation (RAG)** application built with the MERN stack. Sign up, upload documents (PDF, TXT, Markdown), then ask questions and get answers grounded in your document content.
 
 **Live demo:** [https://do-chat-alpha.vercel.app](https://do-chat-alpha.vercel.app)  
 **GitHub:** [https://github.com/VarshaPulikanti/DoChat](https://github.com/VarshaPulikanti/DoChat)
